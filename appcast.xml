@@ -483,6 +483,21 @@
       length="114331096"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 6.0.2</title>
+    <sparkle:version>115</sparkle:version>
+    <sparkle:shortVersionString>6.0.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+    <pubDate>Thu, 26 Nov 2026 04:30:24 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>Diyanet follows its own country split (#14).</strong> Diyanet computes the times it publishes for a city with its joint European calendar (Isha 16°, the 44.5° takdir) in most of Europe, the US, Canada, Russia, Kazakhstan, Mongolia and China, and with its Turkey set (Isha 17°) in Turkey and everywhere else it was sampled. "Diyanet (Turkey)" used the Turkey set everywhere, so in Odense Isha came 7–10 minutes after Diyanet's own table all winter and Fajr was hours off in summer. The preset now picks the set from the location's time zone (`DiyanetCalendarRegion`); Kosovo, which shares `Europe/Belgrade` with Serbia but keeps the Turkey set, is cut out by an outline. Measured against Diyanet's 2026 tables at 98 cities in 80 countries (`scripts/prayer-parity/diyanet_regions.py`): the preset follows the set Diyanet uses at each of them. In Odense Isha now matches Diyanet on 336 of 365 days, and each other day is one minute early, as with the Diyanet Europe method.</li><li><strong>Media pause asks for the event the sandbox allows.</strong> The Automation check for Music and TV asked about any event, and the sandbox lets the app send them only their playback access group, so the check could be refused whatever the user chose; it now asks about their own `pause` (`hookPaus`). Not yet verified on a signed build. `Media.paused` had fired on no install in 90 days; a new `Media.skipped` event names the step that stopped a pause (`no_player`, `not_allowed_*`, `not_playing`, `script_failed`).</li><li><strong>Settings ▸ Methods &amp; Sources</strong> says that Diyanet (Turkey) uses Diyanet's European calendar where Diyanet does.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v6.0.2/PrayerTimes-6.0.2.zip"
+      sparkle:version="115"
+      sparkle:shortVersionString="6.0.2"
+      sparkle:edSignature="lWX+CE2ibxN/cWwlHu20yElyZd1xguUsbh4PzdxDyE0+cKeg1mbtX0Q+l2rA56DsHGTTnmjk32q1tfzmB+BhBA=="
+      length="114343871"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
