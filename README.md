@@ -81,7 +81,7 @@
 
 PrayerTimes Pro ships on two channels. Same app, same price — take whichever suits you.
 
-**Direct download** — signed and notarized, updates itself, and Pro unlocks with a licence key that is yours to keep, on up to three Macs.
+**Direct download** — signed and notarized, updates itself, and Premium unlocks with a licence key that is yours to keep, on up to three Macs.
 
 - [Download the latest DMG](https://abd3lraouf.dev/download/prayertimes/macos)
 - Or with Homebrew: `brew install --cask abd3lraouf-studios/tap/prayertimes`
@@ -99,11 +99,21 @@ PrayerTimes Pro ships on two channels. Same app, same price — take whichever s
 - Menu bar **countdown**, exact time, compact, or icon-only display
 - **Fourteen menu bar styles** that show the adhan, the iqamah and a prayer still waiting at a glance — the classic menu bar stays free, and the red missed-prayer count can be hidden
 - **26 calculation methods**: Muslim World League (MWL), ISNA, Egyptian General Authority, Umm al-Qura (Makkah), Diyanet (Turkey), Kemenag (Indonesia), Karachi, Tehran, Dubai, Qatar, Singapore, Kuwait, Algeria, France, Germany, Malaysia (JAKIM), and more
-- **Auto or manual location** · per-prayer time adjustments to match your local mosque
+- **Auto or manual location**, and setup begins with your city · per-prayer time adjustments to match your local mosque
+- **Mosque Times** — enter the iqamah, Taraweeh and Eid prayer times your mosque announces, and the app counts and reminds by them
 - **Hijri calendar** with adjustable date and Islamic event notifications (Ramadan, Eid al-Fitr, Eid al-Adha, Islamic New Year, Day of Ashura, and more), and the sunnah fasts you follow marked on it
-- **Ramadan mode**: Suhoor and Iftar notifications with pre-alerts
 - **Qibla compass** pointing to the Kaaba from wherever you are
-- **A prayer-times widget** for your desktop and Notification Centre
+- **Widgets** for your desktop and Notification Centre — tick a prayer when you have prayed it, or count down to iftar; on macOS 26 and later, Control Center shows the next prayer, silences the adhan and counts tasbih
+
+### Ramadan
+
+- **A card for the month** — from a week before, it helps you set Ramadan up, then counts down to iftar and to the end of suhoor, with Taraweeh and your khatma pages for the day
+- **Your city’s timetable** — the whole month on one page, ready to print or to share as a PDF or a picture
+- **Suhoor and iftar alerts** with a reminder beforehand, and an optional **suhoor alarm** that sounds on a locked Mac too, as long as the Mac is awake; any key or the mouse stops it
+- **The days you fasted** — one question after Maghrib keeps the count, with a summary to share at the end of the month
+- **Eid** — a reminder for zakat al-fitr, and one before the Eid prayer at your mosque’s time
+
+The first day of Ramadan depends on the moon, and you can move it a day either way.
 
 ### The adhan and the iqamah
 
@@ -129,29 +139,35 @@ PrayerTimes Pro ships on two channels. Same app, same price — take whichever s
 
 ### Look and feel
 
-- **A living sky** — four painted landscapes through seven times of day behind every prayer, now light on your Mac, and a calm full-screen clock for a spare display
+- **Fourteen scenes** behind every prayer, through seven times of day. Six are Islamic landmarks built on real photographs: Quba Mosque, Al Sahaba in Sharm El-Sheikh, the Dome of the Rock, Ortaköy in Istanbul, Hassan II in Casablanca and Baiturrahman in Aceh
+- **Living Scenes** — on Apple silicon the view moves through the place, with wind in the trees, moving water, and your city’s own sun, moon and weather; turn on Sounds of Nature to hear it
+- **Dressed for the season** — lanterns through Ramadan, lights and garlands on both Eids, and a Ramadan cannon that fires at Maghrib and when the fast begins
+- **Six panel themes** — Day, Shadow, River, Light, Garden and Moon: each is a place with your prayers in it. Pull the day through its hours, follow the sun’s shadow, or watch a lamp light or a tree blossom as you mark each prayer
+- **A calm full-screen clock** for a spare display
 - **Liquid Glass** on macOS Tahoe, tinted the colour of the hour
 - **Light/dark mode** follows your system, with an appearance override and accent colour picker
 - **Settings that find themselves** — a sidebar window with search across every pane
 - **iCloud sync** — your prayer log and preferences follow you between Macs, with an export and a year in review
 - **Siri, Shortcuts and Focus** — Shortcuts actions, and a Focus that quiets reminders
-- **10 languages**: English, العربية, Bahasa Indonesia, فارسی, اردو, Türkçe, Bahasa Melayu, Français, Русский, বাংলা — with full RTL support
+- **10 languages**: English, العربية, Bahasa Indonesia, فارسی, اردو, Türkçe, Bahasa Melayu, Français, Русский, বাংলা — with full RTL support, and a new install opens in your Mac’s language
 - **Locale-aware numerals** (Arabic-Indic, Extended Arabic-Indic, Western)
 - **Accessible** — Dynamic Type, Increase Contrast and Reduce Motion respected app-wide
 
-## Free and Pro
+## Free and Premium
 
-PrayerTimes Pro is free to download on either channel, and the heart of it stays free for good: the menu bar countdown, every one of the 26 calculation methods, per-prayer adjustments, notifications, full-screen alerts and the adhan itself, the Stop button, the Hijri calendar with its event and sunnah-fast reminders, Ramadan mode, the Qibla compass, marking each prayer as you pray it, azkar with one reciter, the tasbih shortcut, pausing music for the adhan, Siri and Shortcuts, Liquid Glass, and both light and dark themes. That is a complete prayer times app, and it costs nothing.
+PrayerTimes Pro is free to download on either channel, and the heart of it stays free for good: the menu bar countdown, every one of the 26 calculation methods, per-prayer adjustments, notifications, full-screen alerts and the adhan itself, the Stop button, the Hijri calendar with its event and sunnah-fast reminders, the Ramadan card, timetable and suhoor alarm, Mosque Times, the widgets, the Qibla compass, marking each prayer as you pray it, azkar with one reciter, the tasbih shortcut, pausing music for the adhan, Siri and Shortcuts, Liquid Glass, and both light and dark themes. That is a complete prayer times app, and it costs nothing.
 
 The prayer check-in, the Salawat reminder, a short iqamah after each prayer and the classic menu bar are free too.
 
-A **$19.99 one-time Pro unlock** adds:
+A **one-time Premium unlock** adds:
 
-- **The living sky** — an animated sky behind the countdown across four painted scenes, the sun’s path across the day, the Ramadan cannon, fourteen menu bar styles, a calm full-screen clock for a spare display, and every accent colour.
+- **The scenes** — all fourteen, living on Apple silicon, with the Ramadan lanterns, the Eid lights and the Ramadan cannon; and with them the sun’s path across the day, fourteen menu bar styles, a calm full-screen clock for a spare display, and every accent colour.
 - **Every reciter** — the full adhan library recorded across 28 countries, a separate call for Fajr, every iqamah recording, the spoken pre-prayer announcement voice, and every azkar reciter.
 - **Streaks and qada** — the streak calendar and your records, the Sunnah checklist, and the make-up ledger.
 - **Your daily practice** — daily routines, the khatma planner, and the week and month report.
 - **Travel and your workday** — travel mode's shortened and combined prayers, by your school, a break for each prayer between your meetings, and reminder profiles by day and time.
+
+**Try it first.** Everything in Premium is yours for seven days, once per Mac with the direct download and once per Apple Account on the App Store. The week starts when you press Start, asks for no card, and ends by itself with nothing charged.
 
 One payment, no subscription, no account. Bought for the direct build it stays with your licence key, on up to three Macs; bought on the App Store it stays with your Apple Account.
 
@@ -197,7 +213,7 @@ Every contribution — no matter how small — helps keep the app actively devel
 <!-- BEGIN abd3lraouf-studios:press -->
 ## Press & marketing assets
 
-PrayerTimes Pro keeps accurate prayer times a glance away in the macOS menu bar, with twenty-six calculation methods, ten languages and a prayer log, computed on the Mac itself. It is free as a direct download and on the Mac App Store, and a one-time Pro unlock adds the living sky, every adhan reciter, and streaks and qada.
+PrayerTimes Pro keeps accurate prayer times a glance away in the macOS menu bar, with twenty-six calculation methods, ten languages and a prayer log, computed on the Mac itself. It is free as a direct download and on the Mac App Store, and a one-time Premium unlock adds fourteen scenes, every adhan reciter, and streaks and qada.
 
 **Naming.** Written "PrayerTimes Pro" — one word for the product name, capital P and T, with "Pro" as a separate word. Never "Prayer Times" or "Prayertimes".
 

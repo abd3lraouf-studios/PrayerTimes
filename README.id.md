@@ -81,7 +81,7 @@
 
 PrayerTimes Pro hadir lewat dua kanal. Aplikasi yang sama dengan harga yang sama — pilih yang paling cocok untuk Anda.
 
-**Unduhan langsung** — sudah ditandatangani dan dinotarisasi, memperbarui dirinya sendiri, dan Pro dibuka dengan kunci lisensi yang menjadi milik Anda, untuk hingga tiga Mac.
+**Unduhan langsung** — sudah ditandatangani dan dinotarisasi, memperbarui dirinya sendiri, dan Premium dibuka dengan kunci lisensi yang menjadi milik Anda, untuk hingga tiga Mac.
 
 - [Unduh berkas DMG terbaru](https://abd3lraouf.dev/download/prayertimes/macos)
 - Atau lewat Homebrew: `brew install --cask abd3lraouf-studios/tap/prayertimes`
@@ -97,22 +97,32 @@ PrayerTimes Pro hadir lewat dua kanal. Aplikasi yang sama dengan harga yang sama
 ### Waktu shalat
 
 - **Hitung mundur** di menu bar, waktu pasti, tampilan ringkas, atau hanya ikon
-- **Empat belas gaya menu bar** yang menampilkan adzan, iqamah, dan shalat yang belum dicatat dalam sekejap — menu bar klasik tetap gratis, dan hitungan merah shalat terlewat bisa disembunyikan
+- **Empat belas gaya menu bar** yang menampilkan azan, iqamah, dan shalat yang belum dicatat dalam sekejap — menu bar klasik tetap gratis, dan hitungan merah shalat terlewat bisa disembunyikan
 - **26 metode perhitungan**: Muslim World League (MWL), ISNA, Otoritas Umum Mesir, Umm al-Qura (Makkah), Diyanet (Turki), Kemenag (Indonesia), Karachi, Tehran, Dubai, Qatar, Singapura, Kuwait, Aljazair, Prancis, Jerman, Malaysia (JAKIM), dan lainnya
-- **Lokasi otomatis atau manual** · penyesuaian waktu per shalat untuk menyesuaikan masjid setempat
+- **Lokasi otomatis atau manual**, dan penyiapan dimulai dari kota Anda · penyesuaian waktu per shalat untuk menyesuaikan masjid setempat
+- **Waktu Masjid** — masukkan waktu iqamah, Tarawih, dan shalat Id yang diumumkan masjid Anda, lalu aplikasi menghitung dan mengingatkan berdasarkan waktu itu
 - **Kalender Hijriah** dengan tanggal yang dapat disesuaikan dan notifikasi peristiwa Islam (Ramadan, Idul Fitri, Idul Adha, Tahun Baru Hijriah, Hari Asyura, dan lainnya), dengan puasa sunnah yang Anda ikuti ditandai
-- **Mode Ramadan**: notifikasi Sahur dan Berbuka dengan peringatan dini
 - **Kompas kiblat** yang mengarah ke Ka'bah dari mana pun Anda berada
-- **Widget waktu shalat** untuk desktop dan Pusat Notifikasi
+- **Widget** untuk desktop dan Pusat Notifikasi — tandai shalat yang sudah Anda tunaikan, atau lihat sisa waktu hingga berbuka; di macOS 26 dan yang lebih baru, Pusat Kontrol menampilkan shalat berikutnya, membisukan azan, dan menghitung tasbih
 
-### Adzan dan iqamah
+### Ramadan
 
-- **Notifikasi** sebelum dan saat waktu shalat, dengan opsi peringatan layar penuh, yang tetap di layar selama adzan berkumandang
-- **Pustaka adzan** — koleksi rekaman dari 28 negara, dengan adzan terpisah untuk Subuh, jam senyap, setelan tunda, dan pengumuman per shalat
+- **Kartu untuk sebulan penuh** — sejak sepekan sebelumnya membantu Anda bersiap, lalu menghitung mundur ke waktu berbuka dan ke akhir sahur, lengkap dengan Tarawih dan halaman khatam hari itu
+- **Jadwal Imsakiyah kota Anda** — sebulan penuh dalam satu halaman, siap dicetak atau dibagikan sebagai PDF atau gambar
+- **Peringatan sahur dan berbuka** dengan pengingat sebelumnya, serta **alarm sahur** opsional yang tetap berbunyi saat Mac terkunci, selama Mac terjaga; tombol apa pun atau mouse menghentikannya
+- **Hari-hari puasa Anda** — satu pertanyaan setelah Magrib menjaga hitungannya, dengan ringkasan untuk dibagikan di akhir bulan
+- **Idulfitri** — pengingat zakat fitrah, dan satu lagi sebelum shalat Id pada waktu masjid Anda
+
+Awal Ramadan bergantung pada rukyat hilal, dan Anda dapat memajukan atau memundurkannya sehari.
+
+### Azan dan iqamah
+
+- **Notifikasi** sebelum dan saat waktu shalat, dengan opsi peringatan layar penuh, yang tetap di layar selama azan berkumandang
+- **Pustaka azan** — koleksi rekaman dari 28 negara, dengan azan terpisah untuk Subuh, jam senyap, setelan tunda, dan pengumuman per shalat
 - **Bawa muazin Anda sendiri** — pakai rekaman yang Anda sukai, beri setiap shalat muazinnya sendiri, dan pangkas awalnya sesuai keinginan
-- **Pengingat iqamah** — iqamah diputar beberapa menit setelah adzan, sesuai pilihan Anda untuk setiap shalat: "Qad qāmatis-ṣalāh" singkat atau iqamah lengkap dari lima belas rekaman
-- **Tombol berhenti untuk setiap panggilan** — selama adzan atau iqamah berbunyi, kontrol kecil menampilkannya dengan tombol Berhenti, dan ⌘. menghentikannya dari aplikasi apa pun
-- **Hening untuk adzan** — Music, TV, dan Spotify dijeda selama adzan dan iqamah lalu berlanjut, dan saat Anda sedang menelepon, waktu shalat datang sebagai notifikasi yang tenang
+- **Pengingat iqamah** — iqamah diputar beberapa menit setelah azan, sesuai pilihan Anda untuk setiap shalat: "Qad qāmatis-ṣalāh" singkat atau iqamah lengkap dari lima belas rekaman
+- **Tombol berhenti untuk setiap panggilan** — selama azan atau iqamah berbunyi, kontrol kecil menampilkannya dengan tombol Berhenti, dan ⌘. menghentikannya dari aplikasi apa pun
+- **Hening untuk azan** — Music, TV, dan Spotify dijeda selama azan dan iqamah lalu berlanjut, dan saat Anda sedang menelepon, waktu shalat datang sebagai notifikasi yang tenang
 
 ### Ibadah harian Anda
 
@@ -129,29 +139,35 @@ PrayerTimes Pro hadir lewat dua kanal. Aplikasi yang sama dengan harga yang sama
 
 ### Tampilan dan nuansa
 
-- **Langit yang hidup** — empat pemandangan lukisan dalam tujuh waktu sepanjang hari di balik setiap shalat, kini ringan di Mac Anda, serta jam layar penuh yang tenang untuk layar cadangan
+- **Empat belas pemandangan** di balik setiap shalat, dalam tujuh waktu sepanjang hari. Enam di antaranya bangunan Islam bersejarah yang dibuat dari foto asli: Masjid Quba, Masjid Al Sahaba di Sharm El-Sheikh, Kubah Batu, Masjid Ortaköy di Istanbul, Masjid Hassan II di Casablanca, dan Masjid Raya Baiturrahman di Aceh
+- **Pemandangan Hidup** — di Apple silicon, kamera bergerak menyusuri tempat itu, dengan angin di pepohonan, air yang bergerak, serta matahari, bulan, dan cuaca kota Anda sendiri; nyalakan Suara Alam untuk mendengarnya
+- **Berhias sesuai musimnya** — lentera sepanjang Ramadan, lampu dan hiasan pada kedua hari raya, serta meriam Ramadan yang menembak saat Magrib dan saat puasa dimulai
+- **Enam tema panel** — Hari, Bayangan, Sungai, Cahaya, Kebun, dan Bulan: masing-masing sebuah tempat yang memuat salat Anda. Geser hari melewati jam-jamnya, ikuti bayangan matahari, atau lihat lampu menyala atau pohon berbunga setiap kali Anda menandai salat
+- **Jam layar penuh yang tenang** untuk layar cadangan
 - **Liquid Glass** di macOS Tahoe, berwarna mengikuti waktu
 - **Mode terang/gelap** mengikuti sistem Anda, dengan penimpaan tampilan dan pemilih warna aksen
 - **Pengaturan yang mudah ditemukan** — jendela bersidebar dengan pencarian lintas panel
 - **Sinkronisasi iCloud** — catatan shalat dan preferensi Anda mengikuti antar-Mac, dengan ekspor dan tinjauan setahun
 - **Siri, Pintasan, dan Fokus** — aksi Pintasan, dan Fokus yang menyenyapkan pengingat
-- **10 bahasa**: English, العربية, Bahasa Indonesia, فارسی, اردو, Türkçe, Bahasa Melayu, Français, Русский, বাংলা — dengan dukungan RTL penuh
+- **10 bahasa**: English, العربية, Bahasa Indonesia, فارسی, اردو, Türkçe, Bahasa Melayu, Français, Русский, বাংলা — dengan dukungan RTL penuh, dan pemasangan baru terbuka dalam bahasa Mac Anda
 - **Numeral sesuai lokal** (Arab-Indic, Arab-Indic Diperluas, Barat)
 - **Aksesibilitas** — Dynamic Type, Increase Contrast, dan Reduce Motion dihormati di seluruh aplikasi
 
-## Gratis dan Pro
+## Gratis dan Premium
 
-PrayerTimes Pro gratis diunduh lewat kanal mana pun, dan inti aplikasinya tetap gratis selamanya: hitung mundur di menu bar, seluruh 26 metode perhitungan, penyesuaian per shalat, notifikasi, peringatan layar penuh, dan adzannya sendiri, tombol berhenti, kalender Hijriah beserta pengingat peristiwa dan puasa sunnah, mode Ramadan, kompas kiblat, menandai setiap shalat saat Anda menunaikannya, zikir dengan satu qari, pintasan tasbih, jeda musik saat adzan, Siri dan Pintasan, Liquid Glass, serta tema terang dan gelap. Itu sudah aplikasi waktu shalat yang lengkap, dan tidak memungut biaya apa pun.
+PrayerTimes Pro gratis diunduh lewat kanal mana pun, dan inti aplikasinya tetap gratis selamanya: hitung mundur di menu bar, seluruh 26 metode perhitungan, penyesuaian per shalat, notifikasi, peringatan layar penuh, dan azannya sendiri, tombol berhenti, kalender Hijriah beserta pengingat peristiwa dan puasa sunnah, kartu dan jadwal Ramadan beserta alarm sahur, Waktu Masjid, widget, kompas kiblat, menandai setiap shalat saat Anda menunaikannya, zikir dengan satu qari, pintasan tasbih, jeda musik saat azan, Siri dan Pintasan, Liquid Glass, serta tema terang dan gelap. Itu sudah aplikasi waktu shalat yang lengkap, dan tidak memungut biaya apa pun.
 
 Check-in shalat, pengingat shalawat, iqamah singkat setelah setiap shalat, dan menu bar klasik juga gratis.
 
-**Buka Pro sekali bayar seharga $19,99** menambahkan:
+**Premium, sekali bayar,** menambahkan:
 
-- **Langit yang hidup** — langit beranimasi di balik hitung mundur dalam empat pemandangan lukisan, busur lintasan matahari sepanjang hari, meriam Ramadan, empat belas gaya menu bar, jam layar penuh yang tenang untuk layar cadangan, dan seluruh warna aksen.
-- **Seluruh suara** — pustaka adzan lengkap yang direkam di 28 negara, adzan Subuh terpisah, seluruh rekaman iqamah, suara pengumuman lisan sebelum shalat, dan seluruh qari zikir.
+- **Semua pemandangan** — keempat belasnya, hidup di Apple silicon, dengan lentera Ramadan, lampu hari raya, dan meriam Ramadan; bersamanya busur lintasan matahari sepanjang hari, empat belas gaya menu bar, jam layar penuh yang tenang untuk layar cadangan, dan seluruh warna aksen.
+- **Seluruh suara** — pustaka azan lengkap yang direkam di 28 negara, azan Subuh terpisah, seluruh rekaman iqamah, suara pengumuman lisan sebelum shalat, dan seluruh qari zikir.
 - **Rentetan dan qada** — kalender rentetan beserta catatannya, daftar sunnah, dan buku qada.
 - **Ibadah harian Anda** — wirid harian, perencana khatam, serta laporan pekan dan bulan.
 - **Perjalanan dan hari kerja** — shalat qashar dan jamak dalam mode perjalanan, sesuai mazhab Anda, jeda untuk setiap shalat di antara rapat Anda, dan profil pengingat menurut hari dan jam.
+
+**Coba dulu.** Seluruh isi Premium menjadi milik Anda selama tujuh hari, sekali per Mac pada versi langsung dan sekali per Akun Apple di App Store. Pekan itu dimulai saat Anda menekan Mulai, tanpa kartu, dan berakhir sendiri tanpa tagihan apa pun.
 
 Sekali bayar, tanpa langganan, tanpa akun. Dibeli untuk versi langsung, ia melekat pada kunci lisensi Anda, hingga tiga Mac; dibeli di App Store, ia melekat pada Akun Apple Anda.
 
