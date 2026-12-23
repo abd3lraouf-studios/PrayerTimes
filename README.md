@@ -183,6 +183,7 @@ No advertising, no accounts, and nothing that tracks you across apps or the web.
 - **The free week.** Nothing is sent until you press Start. The direct build then sends our server a code that stands for this Mac, kept for up to two years so the week is given once. On the App Store, Apple keeps the record instead.
 - **Your prayer log and preferences, if you switch on iCloud sync.** They travel through **your own** iCloud to your other Macs, never through a server of ours. It is off until you turn it on. If you donated, your own iCloud also remembers your badge.
 - **What you think of the app** (direct build), only if you write it and press Send.
+- **Messages from us.** Every three hours or so the app fetches one small list from our server, the same for everyone; which messages are for you is decided on your Mac. If one asks a question and you press Send, we keep your answer, your note, the app's version and its language, and nothing that says who you are. Settings → General → Privacy turns messages off, except word of something broken.
 
 The direct build checks for its own updates and for today's price; App Store builds get both from Apple. Whoever answers a request sees your internet address, as anywhere on the web. Our server uses it only to limit repeated requests, and does not keep it.
 

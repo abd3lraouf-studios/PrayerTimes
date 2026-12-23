@@ -183,6 +183,7 @@ Tanpa iklan, tanpa akun, dan tanpa apa pun yang melacak Anda lintas aplikasi ata
 - **Minggu gratis.** Tidak ada yang dikirim sebelum Anda menekan Mulai. Setelah itu versi langsung mengirim ke server kami sebuah kode yang mewakili Mac ini, disimpan paling lama dua tahun agar minggu itu diberikan sekali saja. Di App Store, catatan itu disimpan oleh Apple.
 - **Catatan salat dan preferensi Anda, jika Anda mengaktifkan sinkronisasi iCloud.** Keduanya berpindah lewat **iCloud Anda sendiri** ke Mac lain, bukan lewat server kami. Fitur ini nonaktif sampai Anda menyalakannya. Jika Anda berdonasi, iCloud Anda sendiri juga mengingat lencana Anda.
 - **Pendapat Anda tentang aplikasi** (versi langsung), hanya jika Anda menulisnya dan menekan Kirim.
+- **Pesan dari kami.** Kira-kira setiap tiga jam aplikasi mengambil satu daftar kecil dari server kami, sama untuk semua orang; pesan mana yang untuk Anda ditentukan di Mac Anda. Jika sebuah pesan bertanya dan Anda menekan Kirim, kami menyimpan jawaban, catatan, versi aplikasi, dan bahasanya, tanpa apa pun yang menunjukkan siapa Anda. Pesan dapat dimatikan di Pengaturan → Umum → Privasi, kecuali kabar tentang sesuatu yang rusak.
 
 Versi langsung memeriksa pembaruan dan harga hari ini sendiri; versi App Store mendapat keduanya dari Apple. Siapa pun yang menjawab sebuah permintaan melihat alamat internet Anda, seperti di mana pun di web. Server kami memakainya hanya untuk membatasi permintaan berulang, dan tidak menyimpannya.
 
