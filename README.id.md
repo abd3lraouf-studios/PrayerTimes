@@ -54,24 +54,24 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-02.jpg" alt="Baru di 6.0 — Notifikasi, didesain ulang."><br><sub><b>Baru di 6.0</b> — Notifikasi, didesain ulang.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-01.jpg" alt="Tak ada salat terlewat saat bekerja."><br><sub>Tak ada salat terlewat saat bekerja.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-01.jpg" alt="Maghrib. Tepat waktu."><br><sub>Maghrib. Tepat waktu.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-02.jpg" alt="Selalu tahu sisa waktunya."><br><sub>Selalu tahu sisa waktunya.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-03.jpg" alt="Selalu tahu sisa waktunya."><br><sub>Selalu tahu sisa waktunya.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-04.jpg" alt="Salat tepat waktu, setiap hari."><br><sub>Salat tepat waktu, setiap hari.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-03.jpg" alt="Saat Magrib, meriam berdentum."><br><sub>Saat Magrib, meriam berdentum.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-04.jpg" alt="Dari sahur ke berbuka, sebulan penuh."><br><sub>Dari sahur ke berbuka, sebulan penuh.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-05.jpg" alt="Sedang bepergian? Qasar jadi mudah."><br><sub>Sedang bepergian? Qasar jadi mudah.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-06.jpg" alt="Jangan lewatkan zikir Anda."><br><sub>Jangan lewatkan zikir Anda.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-05.jpg" alt="Enam tampilan baru. Sekali lihat."><br><sub>Enam tampilan baru. Sekali lihat.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-06.jpg" alt="Tempat yang Anda kenal, di hari Anda."><br><sub>Tempat yang Anda kenal, di hari Anda.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-07.jpg" alt="Puasa sunah, tepat waktu."><br><sub>Puasa sunah, tepat waktu.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-08.jpg" alt="230 azan dari 28 negara."><br><sub>230 azan dari 28 negara.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-07.jpg" alt="Pengingat yang tepat, di waktu yang tepat."><br><sub>Pengingat yang tepat, di waktu yang tepat.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-08.jpg" alt="Salat tepat waktu, setiap hari."><br><sub>Salat tepat waktu, setiap hari.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-09.jpg" alt="Wirid harian, di satu tempat."><br><sub>Wirid harian, di satu tempat.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-10.jpg" alt="Salat berikutnya dimulai di sini."><br><sub>Salat berikutnya dimulai di sini.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-09.jpg" alt="Jangan lewatkan zikir Anda."><br><sub>Jangan lewatkan zikir Anda.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-10.jpg" alt="230 azan dari 28 negara."><br><sub>230 azan dari 28 negara.</sub></td>
 </tr>
 </table>
 

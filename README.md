@@ -54,24 +54,24 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="New in 6.0 — Notifications, redesigned."><br><sub><b>New in 6.0</b> — Notifications, redesigned.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-01.jpg" alt="Never miss a prayer while you work."><br><sub>Never miss a prayer while you work.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-01.jpg" alt="Maghrib. Right on time."><br><sub>Maghrib. Right on time.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="Always know how long is left."><br><sub>Always know how long is left.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="Always know how long is left."><br><sub>Always know how long is left.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="Pray on time, every day."><br><sub>Pray on time, every day.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="At Maghrib, the cannon fires."><br><sub>At Maghrib, the cannon fires.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="All of Ramadan, suhoor to iftar."><br><sub>All of Ramadan, suhoor to iftar.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="Travelling? Qasr made simple."><br><sub>Travelling? Qasr made simple.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-06.jpg" alt="Never skip your adhkar."><br><sub>Never skip your adhkar.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="Six new looks. One glance."><br><sub>Six new looks. One glance.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-06.jpg" alt="Places you know, in your day."><br><sub>Places you know, in your day.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="Sunnah fasts, right on time."><br><sub>Sunnah fasts, right on time.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-08.jpg" alt="230 adhans from 28 countries."><br><sub>230 adhans from 28 countries.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="The right reminder, at the right time."><br><sub>The right reminder, at the right time.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-08.jpg" alt="Pray on time, every day."><br><sub>Pray on time, every day.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-09.jpg" alt="Your daily wird, in one place."><br><sub>Your daily wird, in one place.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-10.jpg" alt="Your next prayer starts here."><br><sub>Your next prayer starts here.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-09.jpg" alt="Never skip your adhkar."><br><sub>Never skip your adhkar.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-10.jpg" alt="230 adhans from 28 countries."><br><sub>230 adhans from 28 countries.</sub></td>
 </tr>
 </table>
 
