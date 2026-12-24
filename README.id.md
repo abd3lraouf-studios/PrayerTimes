@@ -145,7 +145,7 @@ PrayerTimes Pro gratis diunduh lewat kanal mana pun, dan inti aplikasinya tetap 
 
 Check-in shalat, pengingat shalawat, iqamah singkat setelah setiap shalat, dan menu bar klasik juga gratis.
 
-**Buka Pro sekali bayar seharga $14,99** menambahkan:
+**Buka Pro sekali bayar seharga $19,99** menambahkan:
 
 - **Langit yang hidup** — langit beranimasi di balik hitung mundur dalam empat pemandangan lukisan, busur lintasan matahari sepanjang hari, meriam Ramadan, empat belas gaya menu bar, jam layar penuh yang tenang untuk layar cadangan, dan seluruh warna aksen.
 - **Seluruh suara** — pustaka adzan lengkap yang direkam di 28 negara, adzan Subuh terpisah, seluruh rekaman iqamah, suara pengumuman lisan sebelum shalat, dan seluruh qari zikir.

@@ -145,7 +145,7 @@ PrayerTimes Pro is free to download on either channel, and the heart of it stays
 
 The prayer check-in, the Salawat reminder, a short iqamah after each prayer and the classic menu bar are free too.
 
-A **$14.99 one-time Pro unlock** adds:
+A **$19.99 one-time Pro unlock** adds:
 
 - **The living sky** — an animated sky behind the countdown across four painted scenes, the sun’s path across the day, the Ramadan cannon, fourteen menu bar styles, a calm full-screen clock for a spare display, and every accent colour.
 - **Every reciter** — the full adhan library recorded across 28 countries, a separate call for Fajr, every iqamah recording, the spoken pre-prayer announcement voice, and every azkar reciter.
