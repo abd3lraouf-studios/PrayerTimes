@@ -511,6 +511,21 @@
       length="192214602"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 6.1.1</title>
+    <sparkle:version>118</sparkle:version>
+    <sparkle:shortVersionString>6.1.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Sun, 27 Dec 2026 12:29:18 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>A hang on the minute (Sentry PRAYERTIMES-4).</strong> On a busy Mac the app could stop answering for a few seconds when the menu bar's minute changed, and did the same work many times over while it opened. That work is now done far less often and away from the main thread. Seen once, in 6.1.0 on macOS 27.2.1. The App Store build did not have it.</li><li><strong>Your own photo behind the prayer times (Premium).</strong> The picture was read from the disk again in each update of the open panel, once a second. It is now read once, when it is chosen or first shown.</li><li><strong>The updater is Sparkle 2.11.1</strong>, up from 2.9.1, with the security fixes published between the two. An update's signature is checked before its file is opened, and package installers are refused: the app ships as a disk image. Not in the App Store build, which has no updater.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v6.1.1/PrayerTimes-6.1.1.zip"
+      sparkle:version="118"
+      sparkle:shortVersionString="6.1.1"
+      sparkle:edSignature="7ZVlxC0ZCCLHnz/bi0hwjWG+ojUTnO9AhJYXYxXOq4DlkxnXBc1W6kMy2i7IuJMPqRi4yuGuVb/cb7ipCa3zAw=="
+      length="192215940"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
