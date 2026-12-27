@@ -525,6 +525,21 @@
       length="192215940"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 6.1.2</title>
+    <sparkle:version>119</sparkle:version>
+    <sparkle:shortVersionString>6.1.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Sun, 27 Dec 2026 13:38:25 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>The menu bar pill rests.</strong> On some Macs the pill kept drawing itself, about a third of one processor core with nothing open. AppKit changes the status button's appearance for a moment when it draws a copy of the item, the pill was rendered again on that change, and the new render made another copy. The pill now carries its colours for a dark bar and for a light one and picks between them as it is drawn. Measured on one Mac with macOS 27.2.1: 37 % before, 0.2 % after. Classic, which has no pill, did not do this.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v6.1.2/PrayerTimes-6.1.2.zip"
+      sparkle:version="119"
+      sparkle:shortVersionString="6.1.2"
+      sparkle:edSignature="B2A/7CHKVT/Dj6K+n8CCuQCvC3EdSw3ZdtU7ssq/RYWHVGpUS9nb4gCX5o1V3wopUN+o5cSdUioTBAn7K7YTAA=="
+      length="192228693"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
