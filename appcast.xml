@@ -539,6 +539,21 @@
       length="192228693"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 6.1.3</title>
+    <sparkle:version>120</sparkle:version>
+    <sparkle:shortVersionString>6.1.3</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Tue, 29 Dec 2026 09:44:24 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>Hangs on a busy Mac (Sentry PRAYERTIMES-B, -A and -5).</strong> Three questions to macOS were asked on the main thread and could take over two seconds there: which apps are running, once a minute; whether the microphone is in use, at launch; and the list of audio codecs, with the first sound. They are now asked in the background. Seen on two kinds of Mac with macOS 27.2.1, in 6.1.0 and 6.1.2. The hangs themselves were not reproduced.</li><li><strong>Updates (direct download).</strong> Sparkle checks once a day and counts a failed check as done, so a Mac that wakes before its Wi-Fi could miss each day's. The app looks again when the network is back. The Updates card in Settings says when a check did not go through, when the app runs from its disk image, and when an install did not work, with a way to download it.</li><li><strong>Restore (App Store).</strong> When Apple's sync fails, a purchase already on the Mac is still found. Closing Apple's sign-in is not shown as an error.</li><li><strong>Downloads.</strong> A file the server could not give for a moment is asked for once more.</li><li><strong>Reports of a problem.</strong> A crash, a hang or a failure is sent with the last thirty events before it and how the Mac stood: memory, load, heat, network, lock. A crash says where in the code it was, on the App Store build too. An update or a restart of the Mac is not reported as a crash. As before: no place, nothing from the prayer log but that something was marked, nothing typed, and one switch in Settings ▸ General ▸ Diagnostics.</li><li><strong>Privacy.</strong> The direct build's crash reports listed the addresses the app had asked, and two of them, to OpenStreetMap, could hold a rounded position or the city typed in the search. The part of an address that holds them is now left out, and Sentry is given no IP address to look up a city from.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v6.1.3/PrayerTimes-6.1.3.zip"
+      sparkle:version="120"
+      sparkle:shortVersionString="6.1.3"
+      sparkle:edSignature="pao/Du9SpIWzs7651EHRexwD1u3ft03cy1YV+f9Lcw3a9feAy/AHt1t4DUEEAFTNgABnktHFbWc5kRA/XkebCw=="
+      length="192328924"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
