@@ -45,9 +45,9 @@
 
 ## Why PrayerTimes Pro?
 
-- **Private by default** — no accounts, and nothing that follows you across apps or the web. Prayer times are calculated on your Mac, and your precise location is never transmitted. Anonymous diagnostics can be switched off under Settings → General → Diagnostics.
+- **Private by default** — no accounts, and nothing that follows you across apps or the web. Prayer times are calculated on your Mac, and your precise location is never transmitted. Anonymous diagnostics can be switched off under Settings → General → Privacy.
 - **Designed for the menu bar** — always visible, never in the way. Countdown, exact time, compact, or icon-only.
-- **Accurate worldwide** — 26 calculation methods, per-prayer adjustments, custom angles.
+- **Accurate worldwide** — 26 calculation methods, per-prayer adjustments.
 - **Offline-first** — prayer times are calculated on your Mac, so they keep working without a connection.
 
 ## A closer look
@@ -103,7 +103,7 @@ PrayerTimes Pro ships on two channels. Same app, same price — take whichever s
 - **Mosque Times** — enter the iqamah, Taraweeh and Eid prayer times your mosque announces, and the app counts and reminds by them
 - **Hijri calendar** with adjustable date and Islamic event notifications (Ramadan, Eid al-Fitr, Eid al-Adha, Islamic New Year, Day of Ashura, and more), and the sunnah fasts you follow marked on it
 - **Qibla compass** pointing to the Kaaba from wherever you are
-- **Widgets** for your desktop and Notification Centre — tick a prayer when you have prayed it, or count down to iftar; on macOS 26 and later, Control Center shows the next prayer, silences the adhan and counts tasbih
+- **Widgets** for your desktop and Notification Centre — tick a prayer when you have prayed it, count down to iftar, or see tonight’s moon; on macOS 26 and later, Control Center shows the next prayer, silences the adhan and counts tasbih
 
 ### Ramadan
 
@@ -121,13 +121,13 @@ The first day of Ramadan depends on the moon, and you can move it a day either w
 - **Adhan library** — a catalogue of recordings from 28 countries, with a separate adhan for Fajr, quiet hours, snooze defaults, and per-prayer announcements
 - **Bring your own muezzin** — use a recording you already love, give each prayer its own reciter, and trim it to begin where you want
 - **Iqamah alert** — the iqamah plays a set number of minutes after the adhan, per prayer: a short "Qad qāmatis-ṣalāh" or a full iqamah from fifteen recordings
-- **A Stop button for every call** — whenever the adhan or the iqamah is sounding, a small control shows it with a Stop button, and ⌘. stops it from any app
+- **A Stop button for every call** — whenever the adhan or the iqamah is sounding, a Stop button is on screen: on the prayer’s own notice, on its full-screen card, or on a small control when neither is up. For the first 30 seconds ⌘. stops it from any app
 - **Quiet for the adhan** — Music, TV and Spotify pause for the adhan and the iqamah and come back afterwards, and during a call, prayer time arrives as a quiet notification
 
 ### Your practice
 
 - **Prayer log** — mark each prayer as you pray it, with a Fajr-anchored day rollover, streaks, and make-up (qada) tracking
-- **Prayer check-in** — a gentle window asks whether you have prayed: once after the prayer, and once more before its time ends
+- **Prayer check-in** — the prayer’s notice asks whether you have prayed: once after the prayer, and once more before its time ends; an answer given by mistake can be taken back
 - **Sunnah & Nawāfil** tracking alongside the five obligatory prayers
 - **Azkar** — morning, evening, after-prayer and bedtime adhkar and all of Hisn al-Muslim, counted as you go and recited aloud word by word; count tasbih from any app with a shortcut you choose
 - **Daily routines** — your adhkar, Quran pages and tasbih in one daily wird, with a player of its own
@@ -139,6 +139,8 @@ The first day of Ramadan depends on the moon, and you can move it a day either w
 
 ### Look and feel
 
+- **The day on one line** — the sun stands where it is between Fajr and Isha, and tonight’s moon after dark. Pull it to another hour and the light, the prayers and the time left go with it
+- **A countdown in the scene** — on Apple silicon the time left stands in the place itself, behind the palms and mirrored in the water. It comes in eleven shapes with their own colours, with Premium; without it the time left is a plain white figure
 - **Fourteen scenes** behind every prayer, through seven times of day. Six are Islamic landmarks built on real photographs: Quba Mosque, Al Sahaba in Sharm El-Sheikh, the Dome of the Rock, Ortaköy in Istanbul, Hassan II in Casablanca and Baiturrahman in Aceh
 - **Living Scenes** — on Apple silicon the view moves through the place, with wind in the trees, moving water, and your city’s own sun, moon and weather; turn on Sounds of Nature to hear it
 - **Dressed for the season** — lanterns through Ramadan, lights and garlands on both Eids, and a Ramadan cannon that fires at Maghrib and when the fast begins
@@ -161,7 +163,7 @@ The prayer check-in, the Salawat reminder, a short iqamah after each prayer and 
 
 A **one-time Premium unlock** adds:
 
-- **The scenes** — all fourteen, living on Apple silicon, with the Ramadan lanterns, the Eid lights and the Ramadan cannon; and with them the sun’s path across the day, fourteen menu bar styles, a calm full-screen clock for a spare display, and every accent colour.
+- **The scenes** — all fourteen, living on Apple silicon, with the Ramadan lanterns, the Eid lights and the Ramadan cannon; and with them the countdown’s ten other shapes, fourteen menu bar styles, a calm full-screen clock for a spare display, and every accent colour.
 - **Every reciter** — the full adhan library recorded across 28 countries, a separate call for Fajr, every iqamah recording, the spoken pre-prayer announcement voice, and every azkar reciter.
 - **Streaks and qada** — the streak calendar and your records, the Sunnah checklist, and the make-up ledger.
 - **Your daily practice** — daily routines, the khatma planner, and the week and month report.
@@ -175,7 +177,7 @@ One payment, no subscription, no account. Bought for the direct build it stays w
 
 No advertising, no accounts, and nothing that tracks you across apps or the web. Prayer times are calculated entirely on your Mac, and your **precise** location is never transmitted. This is everything that does leave the Mac:
 
-- **Usage counts** from both builds, with how the app last closed, and crash reports from the direct download. They say which features are used — that a prayer was marked, for example — under a random number made for this installation, and another made anew each time the app starts. With something that went wrong come the last things the app did before it, the kind of Mac and how it stood: memory, load, network. Never your location, the log itself, your licence key or anything you type. One switch turns them off: Settings → General → Diagnostics. After that the direct build sends only two checks that protect the licence: a key it could not read, and signs of tampering.
+- **Usage counts** from both builds, with how the app last closed, and crash reports from the direct download. They say which features are used — that a prayer was marked, for example — under a random number made for this installation, and another made anew each time the app starts. With something that went wrong come the last things the app did before it, the kind of Mac and how it stood: memory, load, network. Never your location, the log itself, your licence key or anything you type. One switch turns them off: Settings → General → Privacy. After that the direct build sends only two checks that protect the licence: a key it could not read, and signs of tampering.
 - **Your place, to name it.** The app rounds your position to ~1.1 km and asks Apple's geocoder for the city; the map in the location picker is Apple's too. Sending that coarsened coordinate to **OpenStreetMap Nominatim** instead — which Indonesian, Persian and Urdu need for a correctly-written name — is **off by default** and opt-in under Settings → Prayer Times → Location. Searching for a city sends OpenStreetMap the text you type.
 - **Your area, for the weather in the living scenes** (Premium). While a scene is on screen, your position is rounded to ~11 km and sent to our server with no identifier. Our server asks **MET Norway** for the forecast, and MET Norway never sees your Mac. We keep that area's forecast for an hour or more, and nothing about who asked. You can switch it off in Settings → Appearance → Scenes.
 - **Proof of Premium.** Premium sounds and scenes download on demand from our own server, which first checks your licence, or your App Store transaction number with Apple. The free ones need no proof.

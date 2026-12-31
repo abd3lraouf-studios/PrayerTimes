@@ -45,9 +45,9 @@
 
 ## Mengapa PrayerTimes Pro?
 
-- **Privat secara bawaan** — tanpa akun, dan tanpa apa pun yang mengikuti Anda lintas aplikasi atau web. Waktu salat dihitung di Mac Anda, dan lokasi presisi Anda tidak pernah dikirim. Diagnostik anonim dapat dimatikan di Pengaturan → Umum → Diagnostik.
+- **Privat secara bawaan** — tanpa akun, dan tanpa apa pun yang mengikuti Anda lintas aplikasi atau web. Waktu salat dihitung di Mac Anda, dan lokasi presisi Anda tidak pernah dikirim. Diagnostik anonim dapat dimatikan di Pengaturan → Umum → Privasi.
 - **Dirancang untuk menu bar** — selalu terlihat, tidak pernah mengganggu. Hitung mundur, waktu pasti, ringkas, atau hanya ikon.
-- **Akurat di seluruh dunia** — 26 metode perhitungan, penyesuaian per shalat, sudut khusus.
+- **Akurat di seluruh dunia** — 26 metode perhitungan, penyesuaian per shalat.
 - **Offline-first** — waktu shalat dihitung di Mac Anda, jadi tetap berfungsi tanpa koneksi.
 
 ## Lebih dekat
@@ -103,7 +103,7 @@ PrayerTimes Pro hadir lewat dua kanal. Aplikasi yang sama dengan harga yang sama
 - **Waktu Masjid** — masukkan waktu iqamah, Tarawih, dan shalat Id yang diumumkan masjid Anda, lalu aplikasi menghitung dan mengingatkan berdasarkan waktu itu
 - **Kalender Hijriah** dengan tanggal yang dapat disesuaikan dan notifikasi peristiwa Islam (Ramadan, Idul Fitri, Idul Adha, Tahun Baru Hijriah, Hari Asyura, dan lainnya), dengan puasa sunnah yang Anda ikuti ditandai
 - **Kompas kiblat** yang mengarah ke Ka'bah dari mana pun Anda berada
-- **Widget** untuk desktop dan Pusat Notifikasi — tandai shalat yang sudah Anda tunaikan, atau lihat sisa waktu hingga berbuka; di macOS 26 dan yang lebih baru, Pusat Kontrol menampilkan shalat berikutnya, membisukan azan, dan menghitung tasbih
+- **Widget** untuk desktop dan Pusat Notifikasi — tandai shalat yang sudah Anda tunaikan, lihat sisa waktu hingga berbuka, atau bulan malam ini; di macOS 26 dan yang lebih baru, Pusat Kontrol menampilkan shalat berikutnya, membisukan azan, dan menghitung tasbih
 
 ### Ramadan
 
@@ -121,13 +121,13 @@ Awal Ramadan bergantung pada rukyat hilal, dan Anda dapat memajukan atau memundu
 - **Pustaka azan** — koleksi rekaman dari 28 negara, dengan azan terpisah untuk Subuh, jam senyap, setelan tunda, dan pengumuman per shalat
 - **Bawa muazin Anda sendiri** — pakai rekaman yang Anda sukai, beri setiap shalat muazinnya sendiri, dan pangkas awalnya sesuai keinginan
 - **Pengingat iqamah** — iqamah diputar beberapa menit setelah azan, sesuai pilihan Anda untuk setiap shalat: "Qad qāmatis-ṣalāh" singkat atau iqamah lengkap dari lima belas rekaman
-- **Tombol berhenti untuk setiap panggilan** — selama azan atau iqamah berbunyi, kontrol kecil menampilkannya dengan tombol Berhenti, dan ⌘. menghentikannya dari aplikasi apa pun
+- **Tombol berhenti untuk setiap panggilan** — selama azan atau iqamah berbunyi, tombol Berhenti ada di layar: di pemberitahuan shalat itu sendiri, di kartu layar penuhnya, atau di kontrol kecil bila keduanya tidak tampil. Selama 30 detik pertama ⌘. menghentikannya dari aplikasi apa pun
 - **Hening untuk azan** — Music, TV, dan Spotify dijeda selama azan dan iqamah lalu berlanjut, dan saat Anda sedang menelepon, waktu shalat datang sebagai notifikasi yang tenang
 
 ### Ibadah harian Anda
 
 - **Catatan shalat** — tandai setiap shalat saat Anda menunaikannya, dengan pergantian hari berpatokan Subuh, rentetan (streak), dan pelacakan qada
-- **Check-in shalat** — jendela yang lembut menanyakan apakah Anda sudah shalat: sekali setelah waktunya masuk, dan sekali lagi sebelum waktunya habis
+- **Check-in shalat** — pemberitahuan shalat itu sendiri menanyakan apakah Anda sudah shalat, dan jawabannya bisa dibatalkan: sekali setelah waktunya masuk, dan sekali lagi sebelum waktunya habis
 - **Sunnah & Nawafil** di samping lima shalat wajib
 - **Zikir** — zikir pagi, petang, setelah shalat, dan sebelum tidur, serta seluruh Hisnul Muslim, dihitung sambil berzikir dan dilantunkan kata demi kata; hitung tasbih dari aplikasi mana pun dengan pintasan pilihan Anda
 - **Wirid harian** — zikir, halaman Al-Qur'an, dan tasbih Anda dalam satu wirid harian, dengan pemutarnya sendiri
@@ -139,6 +139,8 @@ Awal Ramadan bergantung pada rukyat hilal, dan Anda dapat memajukan atau memundu
 
 ### Tampilan dan nuansa
 
+- **Sehari dalam satu garis** — matahari berada di tempatnya antara Subuh dan Isya, dan bulan malam ini setelah gelap. Tarik ke jam lain, maka cahaya, shalat, dan sisa waktu ikut bersamanya
+- **Hitung mundur di dalam pemandangan** — di Apple silicon sisa waktu berdiri di tempat itu sendiri, di balik pohon kurma dan terpantul di air. Ada sebelas bentuk dengan warnanya, dengan Premium; tanpanya sisa waktu adalah angka putih biasa
 - **Empat belas pemandangan** di balik setiap shalat, dalam tujuh waktu sepanjang hari. Enam di antaranya bangunan Islam bersejarah yang dibuat dari foto asli: Masjid Quba, Masjid Al Sahaba di Sharm El-Sheikh, Kubah Batu, Masjid Ortaköy di Istanbul, Masjid Hassan II di Casablanca, dan Masjid Raya Baiturrahman di Aceh
 - **Pemandangan Hidup** — di Apple silicon, kamera bergerak menyusuri tempat itu, dengan angin di pepohonan, air yang bergerak, serta matahari, bulan, dan cuaca kota Anda sendiri; nyalakan Suara Alam untuk mendengarnya
 - **Berhias sesuai musimnya** — lentera sepanjang Ramadan, lampu dan hiasan pada kedua hari raya, serta meriam Ramadan yang menembak saat Magrib dan saat puasa dimulai
@@ -161,7 +163,7 @@ Check-in shalat, pengingat shalawat, iqamah singkat setelah setiap shalat, dan m
 
 **Premium, sekali bayar,** menambahkan:
 
-- **Semua pemandangan** — keempat belasnya, hidup di Apple silicon, dengan lentera Ramadan, lampu hari raya, dan meriam Ramadan; bersamanya busur lintasan matahari sepanjang hari, empat belas gaya menu bar, jam layar penuh yang tenang untuk layar cadangan, dan seluruh warna aksen.
+- **Semua pemandangan** — keempat belasnya, hidup di Apple silicon, dengan lentera Ramadan, lampu hari raya, dan meriam Ramadan; bersamanya sepuluh bentuk lain hitung mundur, empat belas gaya menu bar, jam layar penuh yang tenang untuk layar cadangan, dan seluruh warna aksen.
 - **Seluruh suara** — pustaka azan lengkap yang direkam di 28 negara, azan Subuh terpisah, seluruh rekaman iqamah, suara pengumuman lisan sebelum shalat, dan seluruh qari zikir.
 - **Rentetan dan qada** — kalender rentetan beserta catatannya, daftar sunnah, dan buku qada.
 - **Ibadah harian Anda** — wirid harian, perencana khatam, serta laporan pekan dan bulan.
@@ -175,7 +177,7 @@ Sekali bayar, tanpa langganan, tanpa akun. Dibeli untuk versi langsung, ia melek
 
 Tanpa iklan, tanpa akun, dan tanpa apa pun yang melacak Anda lintas aplikasi atau web. Waktu salat dihitung sepenuhnya di Mac Anda, dan lokasi **presisi** Anda tidak pernah dikirim. Inilah semua yang benar-benar keluar dari Mac Anda:
 
-- **Hitungan penggunaan** dari kedua versi, beserta cara aplikasi terakhir kali tertutup, dan laporan kerusakan dari unduhan langsung. Isinya fitur mana yang dipakai — misalnya bahwa sebuah salat ditandai — dengan nomor acak yang dibuat untuk instalasi ini, dan satu nomor lagi yang dibuat baru setiap kali aplikasi dijalankan. Bersama sebuah masalah dikirim hal-hal terakhir yang dilakukan aplikasi sebelumnya, jenis Mac, dan keadaannya: memori, beban, jaringan. Tidak pernah lokasi Anda, catatan salat itu sendiri, kunci lisensi, atau apa pun yang Anda ketik. Satu sakelar mematikannya: Pengaturan → Umum → Diagnostik. Setelah itu versi langsung hanya mengirim dua pemeriksaan yang melindungi lisensi: kunci yang tidak dapat dibaca, dan tanda bahwa aplikasi diutak-atik.
+- **Hitungan penggunaan** dari kedua versi, beserta cara aplikasi terakhir kali tertutup, dan laporan kerusakan dari unduhan langsung. Isinya fitur mana yang dipakai — misalnya bahwa sebuah salat ditandai — dengan nomor acak yang dibuat untuk instalasi ini, dan satu nomor lagi yang dibuat baru setiap kali aplikasi dijalankan. Bersama sebuah masalah dikirim hal-hal terakhir yang dilakukan aplikasi sebelumnya, jenis Mac, dan keadaannya: memori, beban, jaringan. Tidak pernah lokasi Anda, catatan salat itu sendiri, kunci lisensi, atau apa pun yang Anda ketik. Satu sakelar mematikannya: Pengaturan → Umum → Privasi. Setelah itu versi langsung hanya mengirim dua pemeriksaan yang melindungi lisensi: kunci yang tidak dapat dibaca, dan tanda bahwa aplikasi diutak-atik.
 - **Tempat Anda, untuk mencari namanya.** Aplikasi membulatkan posisi Anda ke ~1,1 km lalu meminta nama kota ke geocoder Apple; peta di pemilih lokasi juga milik Apple. Mengirim koordinat yang sudah dibulatkan itu ke **OpenStreetMap Nominatim** — yang dibutuhkan bahasa Indonesia, Persia, dan Urdu agar namanya tertulis benar — **nonaktif secara bawaan** dan dapat diaktifkan di Pengaturan → Waktu Shalat → Lokasi. Mencari kota mengirim teks yang Anda ketik ke OpenStreetMap.
 - **Area Anda, untuk cuaca di pemandangan hidup** (Premium). Selama pemandangan tampil, posisi Anda dibulatkan ke ~11 km dan dikirim ke server kami tanpa pengenal apa pun. Server kami meminta prakiraan ke **MET Norway**, yang tidak pernah melihat Mac Anda. Prakiraan untuk area itu kami simpan selama satu jam atau lebih, tanpa apa pun tentang siapa yang memintanya. Anda dapat mematikannya di Pengaturan → Tampilan → Pemandangan.
 - **Bukti Premium.** Suara dan pemandangan Premium diunduh sesuai permintaan dari server kami sendiri, yang lebih dulu memeriksa lisensi Anda, atau nomor transaksi App Store Anda ke Apple. Yang gratis tidak memerlukan bukti.
