@@ -55,18 +55,18 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="art/gallery/en/store-01.jpg" alt="Maghrib. Right on time."><br><sub>Maghrib. Right on time.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="Always know how long is left."><br><sub>Always know how long is left.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="The time left, in the place itself."><br><sub>The time left, in the place itself.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="At Maghrib, the cannon fires."><br><sub>At Maghrib, the cannon fires.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="All of Ramadan, suhoor to iftar."><br><sub>All of Ramadan, suhoor to iftar.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="Always know how long is left."><br><sub>Always know how long is left.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="At Maghrib, the cannon fires."><br><sub>At Maghrib, the cannon fires.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="Six new looks. One glance."><br><sub>Six new looks. One glance.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="All of Ramadan, suhoor to iftar."><br><sub>All of Ramadan, suhoor to iftar.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/en/store-06.jpg" alt="Places you know, in your day."><br><sub>Places you know, in your day.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="The right reminder, at the right time."><br><sub>The right reminder, at the right time.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="One notice for each prayer."><br><sub>One notice for each prayer.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/en/store-08.jpg" alt="Pray on time, every day."><br><sub>Pray on time, every day.</sub></td>
 </tr>
 <tr>

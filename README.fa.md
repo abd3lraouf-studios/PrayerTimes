@@ -55,18 +55,18 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="art/gallery/en/store-01.jpg" alt="مغرب، درست سر وقت."><br><sub>مغرب، درست سر وقت.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="همیشه بدانید چقدر مانده است."><br><sub>همیشه بدانید چقدر مانده است.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-02.jpg" alt="زمان مانده، در دل صحنه."><br><sub>زمان مانده، در دل صحنه.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="هنگام مغرب، توپ شلیک می‌شود."><br><sub>هنگام مغرب، توپ شلیک می‌شود.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="همهٔ رمضان، از سحری تا افطار."><br><sub>همهٔ رمضان، از سحری تا افطار.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-03.jpg" alt="همیشه بدانید چقدر مانده است."><br><sub>همیشه بدانید چقدر مانده است.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-04.jpg" alt="هنگام مغرب، توپ شلیک می‌شود."><br><sub>هنگام مغرب، توپ شلیک می‌شود.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="شش ظاهر تازه، با یک نگاه."><br><sub>شش ظاهر تازه، با یک نگاه.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-05.jpg" alt="همهٔ رمضان، از سحری تا افطار."><br><sub>همهٔ رمضان، از سحری تا افطار.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/en/store-06.jpg" alt="جاهایی که می‌شناسید، در روز شما."><br><sub>جاهایی که می‌شناسید، در روز شما.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="یادآوری درست، در وقت درست."><br><sub>یادآوری درست، در وقت درست.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/en/store-07.jpg" alt="یک اعلان برای هر نماز."><br><sub>یک اعلان برای هر نماز.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/en/store-08.jpg" alt="نماز به‌وقت، هر روز."><br><sub>نماز به‌وقت، هر روز.</sub></td>
 </tr>
 <tr>

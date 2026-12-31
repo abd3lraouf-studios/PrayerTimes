@@ -55,18 +55,18 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="art/gallery/ur/store-01.jpg" alt="مغرب، عین وقت پر۔"><br><sub>مغرب، عین وقت پر۔</sub></td>
-<td width="50%" align="center"><img src="art/gallery/ur/store-02.jpg" alt="اگلی نماز تک کا وقت ہمیشہ سامنے۔"><br><sub>اگلی نماز تک کا وقت ہمیشہ سامنے۔</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ur/store-02.jpg" alt="باقی وقت، خود منظر کے اندر۔"><br><sub>باقی وقت، خود منظر کے اندر۔</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ur/store-03.jpg" alt="مغرب پر توپ چلتی ہے۔"><br><sub>مغرب پر توپ چلتی ہے۔</sub></td>
-<td width="50%" align="center"><img src="art/gallery/ur/store-04.jpg" alt="سحری سے افطار تک، پورا رمضان۔"><br><sub>سحری سے افطار تک، پورا رمضان۔</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ur/store-03.jpg" alt="اگلی نماز تک کا وقت ہمیشہ سامنے۔"><br><sub>اگلی نماز تک کا وقت ہمیشہ سامنے۔</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ur/store-04.jpg" alt="مغرب پر توپ چلتی ہے۔"><br><sub>مغرب پر توپ چلتی ہے۔</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ur/store-05.jpg" alt="چھ نئے انداز۔ بس ایک نظر۔"><br><sub>چھ نئے انداز۔ بس ایک نظر۔</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ur/store-05.jpg" alt="سحری سے افطار تک، پورا رمضان۔"><br><sub>سحری سے افطار تک، پورا رمضان۔</sub></td>
 <td width="50%" align="center"><img src="art/gallery/ur/store-06.jpg" alt="جانی پہچانی جگہیں، آپ کے دن میں۔"><br><sub>جانی پہچانی جگہیں، آپ کے دن میں۔</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ur/store-07.jpg" alt="درست یاد دہانی، درست وقت پر۔"><br><sub>درست یاد دہانی، درست وقت پر۔</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ur/store-07.jpg" alt="ہر نماز کی ایک ہی اطلاع۔"><br><sub>ہر نماز کی ایک ہی اطلاع۔</sub></td>
 <td width="50%" align="center"><img src="art/gallery/ur/store-08.jpg" alt="نماز وقت پر پڑھیں، ہر روز۔"><br><sub>نماز وقت پر پڑھیں، ہر روز۔</sub></td>
 </tr>
 <tr>

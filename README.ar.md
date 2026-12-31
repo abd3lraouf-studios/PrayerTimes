@@ -55,18 +55,18 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="art/gallery/ar/store-01.jpg" alt="المغرب، في وقته تمامًا."><br><sub>المغرب، في وقته تمامًا.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/ar/store-02.jpg" alt="اعرف دائمًا كم بقي للصلاة."><br><sub>اعرف دائمًا كم بقي للصلاة.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ar/store-02.jpg" alt="الوقت الباقي، في قلب المشهد."><br><sub>الوقت الباقي، في قلب المشهد.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ar/store-03.jpg" alt="عند المغرب يُطلَق المدفع."><br><sub>عند المغرب يُطلَق المدفع.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/ar/store-04.jpg" alt="من السحور إلى الإفطار، رمضان كله."><br><sub>من السحور إلى الإفطار، رمضان كله.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ar/store-03.jpg" alt="اعرف دائمًا كم بقي للصلاة."><br><sub>اعرف دائمًا كم بقي للصلاة.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ar/store-04.jpg" alt="عند المغرب ينطلق المدفع."><br><sub>عند المغرب ينطلق المدفع.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ar/store-05.jpg" alt="ستة أشكال جديدة. ونظرة واحدة."><br><sub>ستة أشكال جديدة. ونظرة واحدة.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ar/store-05.jpg" alt="من السحور إلى الإفطار، رمضان كله."><br><sub>من السحور إلى الإفطار، رمضان كله.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/ar/store-06.jpg" alt="أماكن تعرفها، في يومك."><br><sub>أماكن تعرفها، في يومك.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/ar/store-07.jpg" alt="التذكير المناسب في وقته."><br><sub>التذكير المناسب في وقته.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/ar/store-07.jpg" alt="إشعار واحد لكل صلاة."><br><sub>إشعار واحد لكل صلاة.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/ar/store-08.jpg" alt="صلِّ في وقتها، كل يوم."><br><sub>صلِّ في وقتها، كل يوم.</sub></td>
 </tr>
 <tr>

@@ -55,18 +55,18 @@
 <table>
 <tr>
 <td width="50%" align="center"><img src="art/gallery/id/store-01.jpg" alt="Maghrib. Tepat waktu."><br><sub>Maghrib. Tepat waktu.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-02.jpg" alt="Selalu tahu sisa waktunya."><br><sub>Selalu tahu sisa waktunya.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-02.jpg" alt="Sisa waktu, di tengah pemandangan."><br><sub>Sisa waktu, di tengah pemandangan.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-03.jpg" alt="Saat Magrib, meriam berdentum."><br><sub>Saat Magrib, meriam berdentum.</sub></td>
-<td width="50%" align="center"><img src="art/gallery/id/store-04.jpg" alt="Dari sahur ke berbuka, sebulan penuh."><br><sub>Dari sahur ke berbuka, sebulan penuh.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-03.jpg" alt="Selalu tahu sisa waktunya."><br><sub>Selalu tahu sisa waktunya.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-04.jpg" alt="Saat Magrib, meriam berdentum."><br><sub>Saat Magrib, meriam berdentum.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-05.jpg" alt="Enam tampilan baru. Sekali lihat."><br><sub>Enam tampilan baru. Sekali lihat.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-05.jpg" alt="Dari sahur ke berbuka, sebulan penuh."><br><sub>Dari sahur ke berbuka, sebulan penuh.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/id/store-06.jpg" alt="Tempat yang Anda kenal, di hari Anda."><br><sub>Tempat yang Anda kenal, di hari Anda.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="art/gallery/id/store-07.jpg" alt="Pengingat yang tepat, di waktu yang tepat."><br><sub>Pengingat yang tepat, di waktu yang tepat.</sub></td>
+<td width="50%" align="center"><img src="art/gallery/id/store-07.jpg" alt="Satu notifikasi untuk tiap salat."><br><sub>Satu notifikasi untuk tiap salat.</sub></td>
 <td width="50%" align="center"><img src="art/gallery/id/store-08.jpg" alt="Salat tepat waktu, setiap hari."><br><sub>Salat tepat waktu, setiap hari.</sub></td>
 </tr>
 <tr>
