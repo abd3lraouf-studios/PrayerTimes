@@ -595,6 +595,21 @@
       length="199713164"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 7.0.2</title>
+    <sparkle:version>124</sparkle:version>
+    <sparkle:shortVersionString>7.0.2</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Fri, 01 Jan 2027 09:24:48 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>What's New keeps the releases before it.</strong> After an update the page listed the releases that were new to you, and whoever had opened 7.0.0 and then got 7.0.1 was shown 7.0.1 alone. Now the earlier releases follow on the same page, newest first, and "You were here" stands between what is new to you and what you had.</li><li><strong>The releases stand on one day.</strong> The first is at dawn and the newest at sunset. As you read down, the sun goes back along its line with the release's number in it; pull the sun, or press a light on the line, and the list goes there. Each major version has a cover of its own: 7, 6, 5 and 4.</li><li><strong>What a line tells of is under it</strong>, where there is something to show: the shapes of the countdown, the scenes, the landmarks, the languages and the film. A line with an arrow opens its place in Settings.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v7.0.2/PrayerTimes-7.0.2.zip"
+      sparkle:version="124"
+      sparkle:shortVersionString="7.0.2"
+      sparkle:edSignature="4++otu6j16AyphWLlrUo4Bc5g218lrcVbHMg1kXodtJ3eB8rpKh0o/nZgzfrz1lmpOxaPsKSSDDUXMHDs0F4Dg=="
+      length="201715103"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
