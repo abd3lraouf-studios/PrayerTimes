@@ -14,7 +14,7 @@
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>نزّل التطبيق لجهاز Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">شاهده على abd3lraouf.dev</a>
 </p>
 
-https://github.com/user-attachments/assets/807279de-1e96-4a16-89e8-c8610e1d2d56
+https://github.com/user-attachments/assets/bd7a546c-d901-413e-8491-8cde5a847841
 
 <div dir="rtl">
 

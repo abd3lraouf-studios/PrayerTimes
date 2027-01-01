@@ -14,7 +14,7 @@
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>Download for Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">See it on abd3lraouf.dev</a>
 </p>
 
-https://github.com/user-attachments/assets/2ef7956d-dc25-4dd6-a987-02ce82848a9d
+https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
 You know those minutes. The table is set, somebody keeps checking the clock, and the whole house is listening for one sound.
 

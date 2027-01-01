@@ -14,7 +14,7 @@
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>Unduh untuk Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">Lihat di abd3lraouf.dev</a>
 </p>
 
-https://github.com/user-attachments/assets/2ef7956d-dc25-4dd6-a987-02ce82848a9d
+https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
 Anda pasti kenal menit-menit itu. Meja sudah siap, ada yang terus melihat jam, dan seisi rumah menunggu satu suara.
 
