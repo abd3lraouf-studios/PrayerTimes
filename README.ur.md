@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ur/download.svg" alt="میک کے لیے ڈاؤن لوڈ کریں" width="440"></a>
 </p>
 
+<p align="center" dir="rtl"><a href="https://abd3lraouf.dev/ramadan/ur/">رمضان 2027 کے اوقات، شہر بہ شہر، چھاپنے کی مفت PDF کے ساتھ</a></p>
+
 ## رازداری
 
 <details>

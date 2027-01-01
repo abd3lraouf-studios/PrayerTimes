@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/en/download.svg" alt="Download for Mac" width="440"></a>
 </p>
 
+<p align="center"><a href="https://abd3lraouf.dev/ramadan/">Ramadan 2027 timetables for 75 cities, each with a free PDF to print</a></p>
+
 ## Privacy
 
 <details>

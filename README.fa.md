@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/fa/download.svg" alt="دانلود برای مک" width="440"></a>
 </p>
 
+<p align="center" dir="rtl"><a href="https://abd3lraouf.dev/ramadan/">زمان‌بندی رمضان ۲۰۲۷ برای ۷۵ شهر، با PDF رایگان برای چاپ (به انگلیسی)</a></p>
+
 ## حریم خصوصی
 
 <details>

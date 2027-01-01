@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/bd7a546c-d901-413e-8491-8cde5a847841
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ar/download.svg" alt="نزّل التطبيق لجهاز Mac" width="440"></a>
 </p>
 
+<p align="center" dir="rtl"><a href="https://abd3lraouf.dev/ramadan/ar/">إمساكية رمضان 2027 لكل مدينة، مع ملف PDF مجاني للطباعة</a></p>
+
 ## الخصوصية
 
 <details>

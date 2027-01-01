@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
     <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/id/download.svg" alt="Unduh untuk Mac" width="440"></a>
 </p>
 
+<p align="center"><a href="https://abd3lraouf.dev/ramadan/id/">Jadwal Imsakiyah Ramadan 2027 per kota, dengan PDF gratis untuk dicetak</a></p>
+
 ## Privasi
 
 <details>
