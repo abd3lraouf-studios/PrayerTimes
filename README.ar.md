@@ -1,39 +1,35 @@
 <p align="center">
-    <a href="README.md">English</a> | <strong>العربية</strong> | <a href="README.fa.md">فارسی</a> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.ur.md">اردو</a>
+    <a href="README.md"><img src="art/readme/lang-en.svg" alt="English" height="30"></a>
+    <a href="README.ar.md"><img src="art/readme/lang-ar-on.svg" alt="العربية" height="30"></a>
+    <a href="README.fa.md"><img src="art/readme/lang-fa.svg" alt="فارسی" height="30"></a>
+    <a href="README.id.md"><img src="art/readme/lang-id.svg" alt="Bahasa Indonesia" height="30"></a>
+    <a href="README.ur.md"><img src="art/readme/lang-ur.svg" alt="اردو" height="30"></a>
 </p>
 
-<h1 align="center">أوقات الصلاة برو</h1>
-
-<p align="center"><strong>الدقائق الأخيرة قبل المغرب، على جهاز Mac.</strong></p>
+<h1 align="center"><img src="art/readme/ar/hero.svg" alt="أوقات الصلاة برو. الدقائق الأخيرة قبل المغرب، على جهاز Mac." width="100%"></h1>
 
 <p align="center">
-    <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="نزّله من Mac App Store" height="44"></a>
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ar/download.svg" alt="نزّل التطبيق لجهاز Mac. مجانًا، بلا إعلانات ولا حساب" width="560"></a>
 </p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>نزّل التطبيق لجهاز Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">شاهده على abd3lraouf.dev</a>
+    <a href="https://abd3lraouf.dev/projects/prayertimes/"><img src="art/readme/ar/site.svg" alt="شاهده على abd3lraouf.dev" height="44"></a> &nbsp; <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="نزّله من Mac App Store" height="44"></a>
 </p>
 
 https://github.com/user-attachments/assets/bd7a546c-d901-413e-8491-8cde5a847841
 
-<div dir="rtl">
+<p align="center"><img src="art/readme/ar/card-a.svg" alt="تعرف تلك الدقائق. المائدة جاهزة، وأحدهم ينظر إلى الساعة كل لحظة، والبيت كله ينتظر صوتًا واحدًا." width="100%"></p>
 
-تعرف تلك الدقائق. المائدة جاهزة، وأحدهم ينظر إلى الساعة كل لحظة، والبيت كله ينتظر صوتًا واحدًا.
+<p align="center"><img src="art/readme/ar/card-b.svg" alt="لكن أغلب الأيام تمرّ بشكل آخر. قلت ستنهي شيئًا واحدًا ثم تقوم، ورفعت رأسك فإذا بالعصر يكاد يفوت." width="100%"></p>
 
-لكن أغلب الأيام تمرّ بشكل آخر. أنت في عملك، قلت ستنهي شيئًا واحدًا ثم تقوم، ورفعت رأسك فإذا بالعصر يكاد يفوت.
-
-يبقى التطبيق في شريط القوائم، وصلوات يومك قريبة منك وأنت تعمل. نظرة واحدة تكفي لتعرف كم بقي. وإذا دخل الوقت سمعت أذانًا تحبه، ووجدت سببًا لتتوقف. وفي رمضان يعيد إليك انتظار الإفطار وفرحته.
-
-ما أجمل أن تغلق جهازك وقد صلّيت الخمس كلها.
-
-المواقيت والأذان مجانًا، بلا إعلانات ولا حساب.
-
-</div>
-
-<h3 align="center">يوم كامل معه في 72 ثانية</h3>
+<p align="center"><img src="art/readme/ar/card-c.svg" alt="أبقِ صلواتك قريبة منك. نظرة واحدة تكفي لتعرف كم بقي. ثم أذان تحبه، وسبب لتتوقف." width="100%"></p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/prayertimes/film/ar"><img src="art/film/day-ar.jpg" alt="شغّل الفيلم: يوم عمل على Mac وصلواته فيه" width="100%"></a>
+    <a href="https://abd3lraouf.dev/prayertimes/film/ar"><img src="art/readme/ar/film.svg" alt="شغّل الفيلم: يوم عمل على Mac وصلواته فيه" width="100%"></a>
+</p>
+
+<p align="center">
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ar/download.svg" alt="نزّل التطبيق لجهاز Mac" width="440"></a>
 </p>
 
 ## الخصوصية

@@ -1,35 +1,35 @@
 <p align="center">
-    <a href="README.md">English</a> | <a href="README.ar.md">العربية</a> | <a href="README.fa.md">فارسی</a> | <strong>Bahasa Indonesia</strong> | <a href="README.ur.md">اردو</a>
+    <a href="README.md"><img src="art/readme/lang-en.svg" alt="English" height="30"></a>
+    <a href="README.ar.md"><img src="art/readme/lang-ar.svg" alt="العربية" height="30"></a>
+    <a href="README.fa.md"><img src="art/readme/lang-fa.svg" alt="فارسی" height="30"></a>
+    <a href="README.id.md"><img src="art/readme/lang-id-on.svg" alt="Bahasa Indonesia" height="30"></a>
+    <a href="README.ur.md"><img src="art/readme/lang-ur.svg" alt="اردو" height="30"></a>
 </p>
 
-<h1 align="center">PrayerTimes Pro</h1>
-
-<p align="center"><strong>Menit-menit terakhir sebelum Magrib, di Mac Anda.</strong></p>
+<h1 align="center"><img src="art/readme/id/hero.svg" alt="PrayerTimes Pro. Menit-menit terakhir sebelum Magrib, di Mac Anda." width="100%"></h1>
 
 <p align="center">
-    <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Unduh di Mac App Store" height="44"></a>
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/id/download.svg" alt="Unduh untuk Mac. Gratis, tanpa iklan dan tanpa akun" width="560"></a>
 </p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>Unduh untuk Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">Lihat di abd3lraouf.dev</a>
+    <a href="https://abd3lraouf.dev/projects/prayertimes/"><img src="art/readme/id/site.svg" alt="Lihat di abd3lraouf.dev" height="44"></a> &nbsp; <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Unduh di Mac App Store" height="44"></a>
 </p>
 
 https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
-Anda pasti kenal menit-menit itu. Meja sudah siap, ada yang terus melihat jam, dan seisi rumah menunggu satu suara.
+<p align="center"><img src="art/readme/id/card-a.svg" alt="Anda pasti kenal menit-menit itu. Meja sudah siap, ada yang terus melihat jam, dan seisi rumah menunggu satu suara." width="100%"></p>
 
-Hari-hari biasa tidak seperti itu. Anda di depan layar, niatnya hanya menyelesaikan satu hal lagi, lalu sadar waktu Asar hampir habis.
+<p align="center"><img src="art/readme/id/card-b.svg" alt="Hari-hari biasa tidak seperti itu. Niatnya hanya menyelesaikan satu hal lagi, lalu sadar waktu Asar hampir habis." width="100%"></p>
 
-PrayerTimes ada di bilah menu Mac dan menjaga shalat Anda tetap dekat selama bekerja. Sekali lirik, Anda tahu sisa waktunya. Saat waktu shalat tiba, Anda mendengar azan yang Anda sukai dan punya alasan untuk berhenti. Di bulan Ramadan, ia mengembalikan rasa menunggu buka puasa, dan bahagianya saat tiba.
-
-Rasanya lega menutup laptop dengan kelima shalat sudah ditunaikan.
-
-Waktu shalat dan azan gratis, tanpa iklan dan tanpa akun.
-
-<h3 align="center">Sehari penuh bersamanya, dalam 72 detik</h3>
+<p align="center"><img src="art/readme/id/card-c.svg" alt="Jaga shalat Anda tetap dekat. Sekali lirik, Anda tahu sisa waktunya. Lalu azan yang Anda sukai, dan alasan untuk berhenti." width="100%"></p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/film/day-en.jpg" alt="Putar film: satu hari kerja di Mac bersama shalat-shalatnya" width="100%"></a>
+    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/readme/id/film.svg" alt="Putar film: satu hari kerja di Mac bersama shalat-shalatnya" width="100%"></a>
+</p>
+
+<p align="center">
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/id/download.svg" alt="Unduh untuk Mac" width="440"></a>
 </p>
 
 ## Privasi

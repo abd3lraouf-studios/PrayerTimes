@@ -1,39 +1,35 @@
 <p align="center">
-    <a href="README.md">English</a> | <a href="README.ar.md">العربية</a> | <strong>فارسی</strong> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.ur.md">اردو</a>
+    <a href="README.md"><img src="art/readme/lang-en.svg" alt="English" height="30"></a>
+    <a href="README.ar.md"><img src="art/readme/lang-ar.svg" alt="العربية" height="30"></a>
+    <a href="README.fa.md"><img src="art/readme/lang-fa-on.svg" alt="فارسی" height="30"></a>
+    <a href="README.id.md"><img src="art/readme/lang-id.svg" alt="Bahasa Indonesia" height="30"></a>
+    <a href="README.ur.md"><img src="art/readme/lang-ur.svg" alt="اردو" height="30"></a>
 </p>
 
-<h1 align="center">اوقات نماز پرو</h1>
-
-<p align="center"><strong>دقیقه‌های آخر پیش از مغرب، روی مک شما.</strong></p>
+<h1 align="center"><img src="art/readme/fa/hero.svg" alt="اوقات نماز پرو. دقیقه‌های آخر پیش از مغرب، روی مک شما." width="100%"></h1>
 
 <p align="center">
-    <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="دانلود از Mac App Store" height="44"></a>
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/fa/download.svg" alt="دانلود برای مک. رایگان، بدون تبلیغ و بدون حساب" width="560"></a>
 </p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>دانلود برای مک</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">دیدن آن در abd3lraouf.dev</a>
+    <a href="https://abd3lraouf.dev/projects/prayertimes/"><img src="art/readme/fa/site.svg" alt="دیدن آن در abd3lraouf.dev" height="44"></a> &nbsp; <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="دانلود از Mac App Store" height="44"></a>
 </p>
 
 https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
-<div dir="rtl">
+<p align="center"><img src="art/readme/fa/card-a.svg" alt="آن دقیقه‌ها را می‌شناسید. سفره چیده شده، یکی مدام به ساعت نگاه می‌کند و همهٔ خانه منتظر یک صداست." width="100%"></p>
 
-آن دقیقه‌ها را می‌شناسید. سفره چیده شده، یکی مدام به ساعت نگاه می‌کند و همهٔ خانه منتظر یک صداست.
+<p align="center"><img src="art/readme/fa/card-b.svg" alt="بیشتر روزها این‌طور نمی‌گذرد. قرار بود فقط یک کار دیگر را تمام کنید، سر بلند می‌کنید و وقت عصر رو به پایان است." width="100%"></p>
 
-بیشتر روزها این‌طور نمی‌گذرد. پشت میز هستید، قرار بود فقط یک کار دیگر را تمام کنید، سر بلند می‌کنید و وقت عصر رو به پایان است.
-
-این برنامه در نوار منوی مک می‌ماند و نمازهای روز را کنار کارتان نگه می‌دارد. با یک نگاه می‌دانید چقدر وقت دارید. وقتی نماز می‌رسد، اذانی را که دوست دارید می‌شنوید و دلیلی برای دست کشیدن از کار دارید. در رمضان هم انتظار افطار و شادی آن را به شما برمی‌گرداند.
-
-چه حس خوبی است که لپ‌تاپ را ببندید و هر پنج نماز را خوانده باشید.
-
-اوقات نماز و اذان رایگان است، بدون تبلیغ و بدون حساب کاربری.
-
-</div>
-
-<h3 align="center">یک روز کامل با آن، در ۷۲ ثانیه</h3>
+<p align="center"><img src="art/readme/fa/card-c.svg" alt="نمازهایتان را نزدیک نگه دارید. با یک نگاه می‌دانید چقدر وقت دارید. بعد اذانی که دوست دارید، و دلیلی برای دست کشیدن از کار." width="100%"></p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/film/day-en.jpg" alt="پخش فیلم: یک روز کاری با مک و نمازهایش" width="100%"></a>
+    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/readme/fa/film.svg" alt="پخش فیلم: یک روز کاری با مک و نمازهایش" width="100%"></a>
+</p>
+
+<p align="center">
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/fa/download.svg" alt="دانلود برای مک" width="440"></a>
 </p>
 
 ## حریم خصوصی

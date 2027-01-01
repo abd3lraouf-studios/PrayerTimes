@@ -1,35 +1,35 @@
 <p align="center">
-    <strong>English</strong> | <a href="README.ar.md">العربية</a> | <a href="README.fa.md">فارسی</a> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.ur.md">اردو</a>
+    <a href="README.md"><img src="art/readme/lang-en-on.svg" alt="English" height="30"></a>
+    <a href="README.ar.md"><img src="art/readme/lang-ar.svg" alt="العربية" height="30"></a>
+    <a href="README.fa.md"><img src="art/readme/lang-fa.svg" alt="فارسی" height="30"></a>
+    <a href="README.id.md"><img src="art/readme/lang-id.svg" alt="Bahasa Indonesia" height="30"></a>
+    <a href="README.ur.md"><img src="art/readme/lang-ur.svg" alt="اردو" height="30"></a>
 </p>
 
-<h1 align="center">PrayerTimes Pro</h1>
-
-<p align="center"><strong>The last minutes before Maghrib, on your Mac.</strong></p>
+<h1 align="center"><img src="art/readme/en/hero.svg" alt="PrayerTimes Pro. The last minutes before Maghrib, on your Mac." width="100%"></h1>
 
 <p align="center">
-    <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="44"></a>
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/en/download.svg" alt="Download for Mac. Free, with no ads and no account" width="560"></a>
 </p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>Download for Mac</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">See it on abd3lraouf.dev</a>
+    <a href="https://abd3lraouf.dev/projects/prayertimes/"><img src="art/readme/en/site.svg" alt="See it on abd3lraouf.dev" height="44"></a> &nbsp; <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Download on the Mac App Store" height="44"></a>
 </p>
 
 https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
-You know those minutes. The table is set, somebody keeps checking the clock, and the whole house is listening for one sound.
+<p align="center"><img src="art/readme/en/card-a.svg" alt="You know those minutes. The table is set, somebody keeps checking the clock, and the whole house is listening for one sound." width="100%"></p>
 
-Most days go by differently. You’re at your desk, you were only going to finish one more thing, and you look up to find Asr nearly gone.
+<p align="center"><img src="art/readme/en/card-b.svg" alt="Most days go by differently. You were only going to finish one more thing, and you look up to find Asr nearly gone." width="100%"></p>
 
-PrayerTimes sits in your Mac’s menu bar and keeps the day’s prayers close while you work. One glance tells you how long you have. When a prayer comes in, you hear an adhan you love, and you have a reason to stop. In Ramadan it gives you back the wait for iftar, and the joy when it ends.
-
-It’s a good feeling, closing the laptop with all five prayers done.
-
-Prayer times and the adhan are free, with no ads and no account.
-
-<h3 align="center">A whole day with it, in 72 seconds</h3>
+<p align="center"><img src="art/readme/en/card-c.svg" alt="Keep your prayers close. One glance tells you how long you have. Then an adhan you love, and a reason to stop." width="100%"></p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/film/day-en.jpg" alt="Play the film: a working day on the Mac, with the prayers in it" width="100%"></a>
+    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/readme/en/film.svg" alt="Play the film: a working day on the Mac, with the prayers in it" width="100%"></a>
+</p>
+
+<p align="center">
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/en/download.svg" alt="Download for Mac" width="440"></a>
 </p>
 
 ## Privacy

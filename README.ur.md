@@ -1,39 +1,35 @@
 <p align="center">
-    <a href="README.md">English</a> | <a href="README.ar.md">العربية</a> | <a href="README.fa.md">فارسی</a> | <a href="README.id.md">Bahasa Indonesia</a> | <strong>اردو</strong>
+    <a href="README.md"><img src="art/readme/lang-en.svg" alt="English" height="30"></a>
+    <a href="README.ar.md"><img src="art/readme/lang-ar.svg" alt="العربية" height="30"></a>
+    <a href="README.fa.md"><img src="art/readme/lang-fa.svg" alt="فارسی" height="30"></a>
+    <a href="README.id.md"><img src="art/readme/lang-id.svg" alt="Bahasa Indonesia" height="30"></a>
+    <a href="README.ur.md"><img src="art/readme/lang-ur-on.svg" alt="اردو" height="30"></a>
 </p>
 
-<h1 align="center">نماز کے اوقات پرو</h1>
-
-<p align="center"><strong>مغرب سے پہلے کے آخری لمحے، آپ کے میک پر۔</strong></p>
+<h1 align="center"><img src="art/readme/ur/hero.svg" alt="نماز کے اوقات پرو. مغرب سے پہلے کے آخری لمحے، آپ کے میک پر۔" width="100%"></h1>
 
 <p align="center">
-    <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Mac App Store سے ڈاؤن لوڈ کریں" height="44"></a>
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ur/download.svg" alt="میک کے لیے ڈاؤن لوڈ کریں. مفت، نہ اشتہار، نہ اکاؤنٹ" width="560"></a>
 </p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><strong>میک کے لیے ڈاؤن لوڈ کریں</strong></a> &nbsp;·&nbsp; <a href="https://abd3lraouf.dev/projects/prayertimes/">abd3lraouf.dev پر دیکھیں</a>
+    <a href="https://abd3lraouf.dev/projects/prayertimes/"><img src="art/readme/ur/site.svg" alt="abd3lraouf.dev پر دیکھیں" height="44"></a> &nbsp; <a href="https://apps.apple.com/app/id6763390896?mt=12"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-mac-app-store.svg" alt="Mac App Store سے ڈاؤن لوڈ کریں" height="44"></a>
 </p>
 
 https://github.com/user-attachments/assets/ca42d489-a091-4105-bb70-f2867d682b52
 
-<div dir="rtl">
+<p align="center"><img src="art/readme/ur/card-a.svg" alt="وہ لمحے آپ کو یاد ہیں۔ دسترخوان بچھا ہے، کوئی بار بار گھڑی دیکھ رہا ہے، اور سارا گھر ایک ہی آواز کا منتظر ہے۔" width="100%"></p>
 
-وہ لمحے آپ کو یاد ہیں۔ دسترخوان بچھا ہے، کوئی بار بار گھڑی دیکھ رہا ہے، اور سارا گھر ایک ہی آواز کا منتظر ہے۔
+<p align="center"><img src="art/readme/ur/card-b.svg" alt="عام دن ایسے نہیں گزرتے۔ سوچا تھا بس ایک چیز اور نمٹا لیں، اور سر اٹھایا تو عصر کا وقت نکلنے کو ہے۔" width="100%"></p>
 
-عام دن ایسے نہیں گزرتے۔ آپ کام پر ہیں، سوچا تھا بس ایک چیز اور نمٹا لیں، اور سر اٹھایا تو عصر کا وقت نکلنے کو ہے۔
-
-یہ ایپ میک کے مینو بار میں رہتی ہے اور کام کے دوران دن کی نمازوں کو آپ کے قریب رکھتی ہے۔ ایک نظر میں پتا چل جاتا ہے کہ کتنا وقت باقی ہے۔ نماز کا وقت ہو تو آپ اپنی پسند کی اذان سنتے ہیں اور رکنے کی وجہ مل جاتی ہے۔ رمضان میں یہ افطار کا انتظار اور اس کی خوشی لوٹا دیتی ہے۔
-
-پانچوں نمازیں پڑھ کر لیپ ٹاپ بند کرنا کتنا اچھا لگتا ہے۔
-
-نماز کے اوقات اور اذان مفت ہیں، نہ اشتہار، نہ اکاؤنٹ۔
-
-</div>
-
-<h3 align="center">اس کے ساتھ پورا دن، 72 سیکنڈ میں</h3>
+<p align="center"><img src="art/readme/ur/card-c.svg" alt="اپنی نمازوں کو قریب رکھیں۔ ایک نظر میں پتا چل جاتا ہے کہ کتنا وقت باقی ہے۔ پھر پسند کی اذان، اور رکنے کی ایک وجہ۔" width="100%"></p>
 
 <p align="center">
-    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/film/day-en.jpg" alt="فلم چلائیں: میک پر کام کا ایک دن اور اس کی نمازیں" width="100%"></a>
+    <a href="https://abd3lraouf.dev/prayertimes/film/en"><img src="art/readme/ur/film.svg" alt="فلم چلائیں: میک پر کام کا ایک دن اور اس کی نمازیں" width="100%"></a>
+</p>
+
+<p align="center">
+    <a href="https://abd3lraouf.dev/download/prayertimes/macos"><img src="art/readme/ur/download.svg" alt="میک کے لیے ڈاؤن لوڈ کریں" width="440"></a>
 </p>
 
 ## رازداری
