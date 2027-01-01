@@ -581,6 +581,21 @@
       length="198028330"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 7.0.1</title>
+    <sparkle:version>123</sparkle:version>
+    <sparkle:shortVersionString>7.0.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Fri, 01 Jan 2027 02:56:58 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>The scenes in Appearance no longer flash.</strong> Their cards were cut from the large pictures, which are kept in a limited space. A page shows forty-two and some seventeen fitted, so a picture that came put another out, which was asked for again, for as long as the page was open. Each scene now has small pictures of its own in the app (98, 1.5 MB in all), which need no download. A large picture that is on the screen is not put out for another.</li><li><strong>A scene over the whole screen (Premium).</strong> The preview of a downloaded scene has View Full Screen: the scene alone, its seven hours with the arrow keys or the buttons, and the full-screen card laid over it where it will stand (the space bar). It closes with Esc, and by itself when a prayer comes in.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v7.0.1/PrayerTimes-7.0.1.zip"
+      sparkle:version="123"
+      sparkle:shortVersionString="7.0.1"
+      sparkle:edSignature="QsCwXHGt+9wU4uxRALQcb6sua4WWxGDSBrgHPrXutVqRP1+EfoNewXqQl7c8qagRqFCVz033p35eEXJn8BdkCA=="
+      length="199713164"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
