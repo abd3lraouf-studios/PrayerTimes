@@ -609,6 +609,21 @@
       length="201715103"
       type="application/octet-stream" />
   </item>
+    <item>
+    <title>Version 7.1.0</title>
+    <sparkle:version>125</sparkle:version>
+    <sparkle:shortVersionString>7.1.0</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+    <pubDate>Sat, 02 Jan 2027 16:23:41 +0000</pubDate>
+    <description><![CDATA[<ul><li><strong>The adhan goes on without its screen.</strong> While the adhan or the iqamah sounds, the full-screen card has Minimize (⌘M). The screen goes down to the prayer's small notice, which has Stop, or away completely: the arrow beside the button chooses, and the choice is kept. With the screen hidden, the call is stopped from the menu bar. A muted adhan stays muted. Dismiss still stops the sound.</li><li><strong>The sun on the notice.</strong> The line along the foot of the notice before a prayer has the sun on it, and for Isha and Fajr the moon of that night. It goes along what is left and is under the prayer's name when its time comes.</li><li><strong>A picture for what a notice is about.</strong> The scene in use, at the prayer's hour, comes in from the far side of the notice and runs out before the words. Ramadan's reminders have two lanterns, the Islamic days and the eve of a fast the moon as it is tonight, and the prayer upon the Prophet ﷺ has Quba in Madinah. The pictures are in the app. With Increase Contrast they are left out.</li><li><strong>The reminder before a prayer folds.</strong> Twelve seconds without the pointer and it is one line; point at it and Hide and Later are back. With VoiceOver or Switch Control it stays whole.</li><li><strong>After an answer.</strong> "I prayed" shows the day's five prayers as a ring with the new one drawn, and Undo is beside the words instead of under them.</li><li><strong>Liquid Glass.</strong> The buttons of a notice, of the Settings menu and of the list of adhkar wore glass on top of glass. In Arabic, Persian and Urdu that second layer was also turned the wrong way, so Later looked like one button inside another; so did Select and Preview on the scene cards.</li><li><strong>Light mode.</strong> The shadow of a notice fell from its words and buttons too, and made them look out of focus. It is the card's alone now.</li></ul>]]></description>
+    <enclosure url="https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v7.1.0/PrayerTimes-7.1.0.zip"
+      sparkle:version="125"
+      sparkle:shortVersionString="7.1.0"
+      sparkle:edSignature="jLJ5GlJeafSxAFOq4ydN3tFKGKyrWvom9xT8gsgXaaVXIQSKf8vnyfEE/iVel/ZG9vg4Cu1p8zcLCQtR0dJ5Bg=="
+      length="201830366"
+      type="application/octet-stream" />
+  </item>
+
 
 
 
